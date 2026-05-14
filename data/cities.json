@@ -1,0 +1,1822 @@
+[
+  {
+    "id": "beijing_shijingshan",
+    "province": "北京市",
+    "name": "石景山区",
+    "jurisdiction": "北京市",
+    "region": "北部",
+    "batch": "新增试点",
+    "mode": "现金补贴",
+    "status": "verified",
+    "modeExplain": "以现金补贴支持照护支出，家庭自主性更强，但需要关注补贴转化为服务的效果。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "详细画像",
+    "benefit": "每月1044元护理补贴；每月6次、每次2小时专业上门照护服务。",
+    "levels": "主要保障重度失能人员。",
+    "catalog": "上门服务涵盖洗头、洗脚、剪指甲、基本生活照料等。",
+    "institutions": "",
+    "highlights": [
+      "护理补贴+上门服务",
+      "重度失能保障",
+      "基本生活照料"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study",
+      "user_city_policy_compilation"
+    ],
+    "sourceStatus": "已接入整理资料，正式提交前需补官方链接复核",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "tianjin",
+    "province": "天津市",
+    "name": "天津市",
+    "jurisdiction": "天津市",
+    "region": "北部",
+    "batch": "新增试点",
+    "mode": "现金补贴",
+    "status": "verified",
+    "modeExplain": "以现金补贴支持照护支出，家庭自主性更强，但需要关注补贴转化为服务的效果。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "详细画像",
+    "benefit": "机构护理按70元/天，基金支付70%；居家护理（机构提供）按2100元/月，基金支付75%；亲情照护每月支付750元给照护人；叠加专业上门服务额外有1100元/月额度。",
+    "levels": "覆盖重度失能人员；2024年底享受待遇人数达2.5万人。",
+    "catalog": "基本生活照料及与之密切相关的医疗护理服务均纳入保障范围。",
+    "institutions": "定点护理机构476家，护理服务人员8400人。",
+    "highlights": [
+      "机构护理70元/天",
+      "居家护理2100元/月",
+      "定点机构476家",
+      "亲情照护补贴"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study",
+      "user_city_policy_compilation"
+    ],
+    "sourceStatus": "已接入整理资料，正式提交前需补官方链接复核",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "jincheng",
+    "province": "山西省",
+    "name": "晋城市",
+    "jurisdiction": "山西省",
+    "region": "中部",
+    "batch": "新增试点",
+    "mode": "混合给付",
+    "status": "verified",
+    "modeExplain": "服务给付与现金/补贴组合，兼顾家庭照护弹性与社会化服务供给。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "详细画像",
+    "benefit": "按重度Ⅰ/Ⅱ/Ⅲ级及护理方式差异化支付：居家自主20—30元/日；居家上门月限额1400—1600元，基金支付70%；机构护理日限额95—105元，基金支付70%；辅具租赁基金支付70%。",
+    "levels": "重度Ⅰ级、Ⅱ级、Ⅲ级。",
+    "catalog": "含家用照护床、多功能轮椅、制氧机等辅具租赁服务。",
+    "institutions": "",
+    "highlights": [
+      "重度三级分层",
+      "居家上门月限额",
+      "辅具租赁70%"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study",
+      "user_city_policy_compilation"
+    ],
+    "sourceStatus": "已接入整理资料，正式提交前需补官方链接复核",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "hohhot",
+    "province": "内蒙古自治区",
+    "name": "呼和浩特市",
+    "jurisdiction": "内蒙古自治区",
+    "region": "西部",
+    "batch": "新增试点",
+    "mode": "服务给付",
+    "status": "verified",
+    "modeExplain": "通过定点机构购买/结算护理服务，强调服务目录、服务过程和质量监管。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "呼和浩特市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "新增试点",
+      "西部",
+      "服务给付",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "panjin",
+    "province": "辽宁省",
+    "name": "盘锦市",
+    "jurisdiction": "辽宁省",
+    "region": "东北",
+    "batch": "新增试点",
+    "mode": "服务给付",
+    "status": "verified",
+    "modeExplain": "通过定点机构购买/结算护理服务，强调服务目录、服务过程和质量监管。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "详细画像",
+    "benefit": "月限额支付。2025年数据：居家护理重度Ⅰ/Ⅱ/Ⅲ级月限额分别为1680元、2010元、2350元，基金支付80%；机构护理支付比例达85%。",
+    "levels": "按重度Ⅰ级、Ⅱ级、Ⅲ级分层支付。",
+    "catalog": "36项标准化护理服务项目。",
+    "institutions": "定点机构49家，其中居家护理机构30家。",
+    "highlights": [
+      "居家支付80%",
+      "机构护理85%",
+      "36项服务",
+      "49家定点机构"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study",
+      "user_city_policy_compilation"
+    ],
+    "sourceStatus": "已接入整理资料，正式提交前需补官方链接复核",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "fuzhou",
+    "province": "福建省",
+    "name": "福州市",
+    "jurisdiction": "福建省",
+    "region": "东部",
+    "batch": "新增试点",
+    "mode": "服务给付",
+    "status": "verified",
+    "modeExplain": "通过定点机构购买/结算护理服务，强调服务目录、服务过程和质量监管。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "详细画像",
+    "benefit": "重度失能按1800元/月，护理时长不少于30小时；中度失能按1200元/月，护理时长不少于20小时。居家护理支付比例85%，机构护理75%。",
+    "levels": "率先将中度失能纳入保障；累计通过评估2054人。",
+    "catalog": "41项标准化服务，含沐浴清洁、关节活动、压疮护理等。",
+    "institutions": "护理机构95家，持证护理员2326名，100%持证上岗。",
+    "highlights": [
+      "中度失能纳入保障",
+      "41项服务",
+      "95家机构",
+      "100%持证上岗"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study",
+      "user_city_policy_compilation"
+    ],
+    "sourceStatus": "已接入整理资料，正式提交前需补官方链接复核",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "kaifeng",
+    "province": "河南省",
+    "name": "开封市",
+    "jurisdiction": "河南省",
+    "region": "中部",
+    "batch": "新增试点",
+    "mode": "服务给付",
+    "status": "verified",
+    "modeExplain": "通过定点机构购买/结算护理服务，强调服务目录、服务过程和质量监管。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "详细画像",
+    "benefit": "累计20351人享受待遇，基金支付率55.32%；累计支付待遇25361.58万元。",
+    "levels": "重度失能人员。",
+    "catalog": "",
+    "institutions": "117家定点护理机构，专兼职护理员超1万名。",
+    "highlights": [
+      "20351人享受待遇",
+      "基金支付率55.32%",
+      "117家定点机构"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study",
+      "user_city_policy_compilation"
+    ],
+    "sourceStatus": "已接入整理资料，正式提交前需补官方链接复核",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "xiangtan",
+    "province": "湖南省",
+    "name": "湘潭市",
+    "jurisdiction": "湖南省",
+    "region": "中部",
+    "batch": "新增试点",
+    "mode": "服务给付",
+    "status": "verified",
+    "modeExplain": "通过定点机构购买/结算护理服务，强调服务目录、服务过程和质量监管。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "湘潭市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "新增试点",
+      "中部",
+      "服务给付",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "nanning",
+    "province": "广西壮族自治区",
+    "name": "南宁市",
+    "jurisdiction": "广西壮族自治区",
+    "region": "西部",
+    "batch": "新增试点",
+    "mode": "服务给付",
+    "status": "verified",
+    "modeExplain": "通过定点机构购买/结算护理服务，强调服务目录、服务过程和质量监管。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "详细画像",
+    "benefit": "覆盖居家上门护理和机构护理；截至2024年4月，累计惠及1.47万失能家庭，选择居家护理的年人均减负超2万元。",
+    "levels": "",
+    "catalog": "2026年起统一为36项：生活照护20项、医疗护理16项；另保留6项支持性器具服务。",
+    "institutions": "截至2024年4月共70家定点机构。",
+    "highlights": [
+      "居家+机构护理",
+      "1.47万家庭",
+      "年人均减负超2万元",
+      "70家定点机构"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study",
+      "user_city_policy_compilation"
+    ],
+    "sourceStatus": "已接入整理资料，正式提交前需补官方链接复核",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "qianxinan",
+    "province": "贵州省",
+    "name": "黔西南布依族苗族自治州",
+    "jurisdiction": "贵州省",
+    "region": "西部",
+    "batch": "新增试点",
+    "mode": "混合给付",
+    "status": "verified",
+    "modeExplain": "服务给付与现金/补贴组合，兼顾家庭照护弹性与社会化服务供给。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "黔西南布依族苗族自治州已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "新增试点",
+      "西部",
+      "混合给付",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "kunming",
+    "province": "云南省",
+    "name": "昆明市",
+    "jurisdiction": "云南省",
+    "region": "西部",
+    "batch": "新增试点",
+    "mode": "现金补贴",
+    "status": "verified",
+    "modeExplain": "以现金补贴支持照护支出，家庭自主性更强，但需要关注补贴转化为服务的效果。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "昆明市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "新增试点",
+      "西部",
+      "现金补贴",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "hanzhong",
+    "province": "陕西省",
+    "name": "汉中市",
+    "jurisdiction": "陕西省",
+    "region": "西部",
+    "batch": "新增试点",
+    "mode": "现金补贴",
+    "status": "verified",
+    "modeExplain": "以现金补贴支持照护支出，家庭自主性更强，但需要关注补贴转化为服务的效果。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "详细画像",
+    "benefit": "居家自主护理月不超450元；上门护理月不超800元；康养机构月不超1100元；医疗机构月不超1200元。2022年起新增居家自主+上门护理组合，按15个标准月付450—1620元。",
+    "levels": "采用国家失能评估标准，分重度Ⅰ级、Ⅱ级、Ⅲ级。",
+    "catalog": "3大类41项：身体护理9项、生活护理17项、医疗护理15项；另含助浴、护理用品、护具租赁。",
+    "institutions": "公开招标2家商业保险公司承办经办工作。",
+    "highlights": [
+      "现金补贴样本",
+      "重度三级",
+      "41项服务",
+      "商保经办"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study",
+      "user_city_policy_compilation"
+    ],
+    "sourceStatus": "已接入整理资料，正式提交前需补官方链接复核",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "gannan",
+    "province": "甘肃省",
+    "name": "甘南藏族自治州",
+    "jurisdiction": "甘肃省",
+    "region": "西部",
+    "batch": "新增试点",
+    "mode": "标准政策卡",
+    "status": "standard",
+    "modeExplain": "已纳入国家试点体系，页面展示基础画像和专家查阅重点，不虚构支付比例。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "甘南藏族自治州已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "新增试点",
+      "西部",
+      "标准政策卡",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "urumqi",
+    "province": "新疆维吾尔自治区",
+    "name": "乌鲁木齐市",
+    "jurisdiction": "新疆维吾尔自治区",
+    "region": "西部",
+    "batch": "新增试点",
+    "mode": "混合给付",
+    "status": "verified",
+    "modeExplain": "服务给付与现金/补贴组合，兼顾家庭照护弹性与社会化服务供给。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "乌鲁木齐市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "新增试点",
+      "西部",
+      "混合给付",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "chengde",
+    "province": "河北省",
+    "name": "承德市",
+    "jurisdiction": "河北省",
+    "region": "北部",
+    "batch": "原有试点",
+    "mode": "服务给付",
+    "status": "verified",
+    "modeExplain": "通过定点机构购买/结算护理服务，强调服务目录、服务过程和质量监管。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "承德市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "北部",
+      "服务给付",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "changchun",
+    "province": "吉林省",
+    "name": "长春市",
+    "jurisdiction": "吉林省",
+    "region": "东北",
+    "batch": "原有试点",
+    "mode": "服务给付",
+    "status": "verified",
+    "modeExplain": "通过定点机构购买/结算护理服务，强调服务目录、服务过程和质量监管。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "长春市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东北",
+      "服务给付",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "jilin_city",
+    "province": "吉林省",
+    "name": "吉林市",
+    "jurisdiction": "吉林省",
+    "region": "东北",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "吉林市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东北",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "tonghua",
+    "province": "吉林省",
+    "name": "通化市",
+    "jurisdiction": "吉林省",
+    "region": "东北",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "通化市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东北",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "songyuan",
+    "province": "吉林省",
+    "name": "松原市",
+    "jurisdiction": "吉林省",
+    "region": "东北",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "松原市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东北",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "meihekou",
+    "province": "吉林省",
+    "name": "梅河口市",
+    "jurisdiction": "吉林省",
+    "region": "东北",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "梅河口市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东北",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "hunchun",
+    "province": "吉林省",
+    "name": "珲春市",
+    "jurisdiction": "吉林省",
+    "region": "东北",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "珲春市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东北",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "qiqihar",
+    "province": "黑龙江省",
+    "name": "齐齐哈尔市",
+    "jurisdiction": "黑龙江省",
+    "region": "东北",
+    "batch": "原有试点",
+    "mode": "服务给付",
+    "status": "verified",
+    "modeExplain": "通过定点机构购买/结算护理服务，强调服务目录、服务过程和质量监管。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "齐齐哈尔市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东北",
+      "服务给付",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "shanghai",
+    "province": "上海市",
+    "name": "上海市",
+    "jurisdiction": "上海市",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "混合给付",
+    "status": "verified",
+    "modeExplain": "服务给付与现金/补贴组合，兼顾家庭照护弹性与社会化服务供给。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "上海市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东部",
+      "混合给付",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "suzhou",
+    "province": "江苏省",
+    "name": "苏州市",
+    "jurisdiction": "江苏省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "服务给付",
+    "status": "verified",
+    "modeExplain": "通过定点机构购买/结算护理服务，强调服务目录、服务过程和质量监管。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "苏州市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东部",
+      "服务给付",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "nantong",
+    "province": "江苏省",
+    "name": "南通市",
+    "jurisdiction": "江苏省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "混合给付",
+    "status": "verified",
+    "modeExplain": "服务给付与现金/补贴组合，兼顾家庭照护弹性与社会化服务供给。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "简明画像",
+    "benefit": "全国首批试点城市，制度探索较早，适合展示独立险种与多方共担路径。",
+    "levels": "以失能人员长期照护需求为核心。",
+    "catalog": "",
+    "institutions": "",
+    "highlights": [
+      "全国首批试点",
+      "制度探索较早",
+      "多方共担"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study",
+      "user_city_policy_compilation"
+    ],
+    "sourceStatus": "已接入整理资料，正式提交前需补官方链接复核",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "ningbo",
+    "province": "浙江省",
+    "name": "宁波市",
+    "jurisdiction": "浙江省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "服务给付",
+    "status": "verified",
+    "modeExplain": "通过定点机构购买/结算护理服务，强调服务目录、服务过程和质量监管。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "详细画像",
+    "benefit": "居家护理按时长给付，重度失能1/2/3级分别为每月20/25/30小时；机构护理每天40—50元。",
+    "levels": "经规范诊疗、失能状态持续6个月以上；初评、复评认定，重度内部细分三个等级。",
+    "catalog": "42项生活照料，如协助进食、翻身拍背；10项医疗护理，如导尿、鼻饲、吸痰。",
+    "institutions": "364家定点机构，护理员近8000名；覆盖偏远乡镇和海岛。",
+    "highlights": [
+      "重度三级按时长",
+      "52项服务",
+      "364家机构",
+      "近8000名护理员"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study",
+      "user_city_policy_compilation"
+    ],
+    "sourceStatus": "已接入整理资料，正式提交前需补官方链接复核",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "anqing",
+    "province": "安徽省",
+    "name": "安庆市",
+    "jurisdiction": "安徽省",
+    "region": "中部",
+    "batch": "原有试点",
+    "mode": "混合给付",
+    "status": "verified",
+    "modeExplain": "服务给付与现金/补贴组合，兼顾家庭照护弹性与社会化服务供给。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "安庆市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "中部",
+      "混合给付",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "shangrao",
+    "province": "江西省",
+    "name": "上饶市",
+    "jurisdiction": "江西省",
+    "region": "中部",
+    "batch": "原有试点",
+    "mode": "混合给付",
+    "status": "verified",
+    "modeExplain": "服务给付与现金/补贴组合，兼顾家庭照护弹性与社会化服务供给。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "上饶市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "中部",
+      "混合给付",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "jinan",
+    "province": "山东省",
+    "name": "济南市",
+    "jurisdiction": "山东省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "简明画像",
+    "benefit": "山东省首批试点城市，适合放在山东省域推进路径中展示。",
+    "levels": "以失能人员长期照护需求为核心。",
+    "catalog": "",
+    "institutions": "",
+    "highlights": [
+      "山东首批试点",
+      "省域推进",
+      "长期照护需求"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study",
+      "user_city_policy_compilation"
+    ],
+    "sourceStatus": "已接入整理资料，正式提交前需补官方链接复核",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "qingdao",
+    "province": "山东省",
+    "name": "青岛市",
+    "jurisdiction": "山东省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "服务给付",
+    "status": "verified",
+    "modeExplain": "通过定点机构购买/结算护理服务，强调服务目录、服务过程和质量监管。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "详细画像",
+    "benefit": "居家照护为核心；2027年起报销比例统一调整至80%。职工入住机构日均自付约50元，居民约35元。",
+    "levels": "重点聚焦脑卒中、阿尔茨海默病等导致的重度失能失智群体；覆盖城乡946万参保人，已惠及16.7万人。",
+    "catalog": "60项细分服务，其中医疗护理27项、生活照料33项。",
+    "institutions": "47家机构集团化连锁经营；农村定点机构占比达44%。",
+    "highlights": [
+      "60项服务",
+      "覆盖946万参保人",
+      "惠及16.7万人",
+      "农村机构44%"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study",
+      "user_city_policy_compilation"
+    ],
+    "sourceStatus": "已接入整理资料，正式提交前需补官方链接复核",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "zibo",
+    "province": "山东省",
+    "name": "淄博市",
+    "jurisdiction": "山东省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "淄博市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东部",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "zaozhuang",
+    "province": "山东省",
+    "name": "枣庄市",
+    "jurisdiction": "山东省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "枣庄市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东部",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "dongying",
+    "province": "山东省",
+    "name": "东营市",
+    "jurisdiction": "山东省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "东营市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东部",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "yantai",
+    "province": "山东省",
+    "name": "烟台市",
+    "jurisdiction": "山东省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "烟台市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东部",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "weifang",
+    "province": "山东省",
+    "name": "潍坊市",
+    "jurisdiction": "山东省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "潍坊市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东部",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "jining",
+    "province": "山东省",
+    "name": "济宁市",
+    "jurisdiction": "山东省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "济宁市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东部",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "taian",
+    "province": "山东省",
+    "name": "泰安市",
+    "jurisdiction": "山东省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "泰安市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东部",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "weihai",
+    "province": "山东省",
+    "name": "威海市",
+    "jurisdiction": "山东省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "威海市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东部",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "rizhao",
+    "province": "山东省",
+    "name": "日照市",
+    "jurisdiction": "山东省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "日照市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东部",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "linyi",
+    "province": "山东省",
+    "name": "临沂市",
+    "jurisdiction": "山东省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "临沂市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东部",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "dezhou",
+    "province": "山东省",
+    "name": "德州市",
+    "jurisdiction": "山东省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "德州市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东部",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "liaocheng",
+    "province": "山东省",
+    "name": "聊城市",
+    "jurisdiction": "山东省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "聊城市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东部",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "binzhou",
+    "province": "山东省",
+    "name": "滨州市",
+    "jurisdiction": "山东省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "滨州市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东部",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "heze",
+    "province": "山东省",
+    "name": "菏泽市",
+    "jurisdiction": "山东省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "省域实践",
+    "status": "provincial",
+    "modeExplain": "按省域推进路径展示，适合从重点联系省份、统筹区实践和省级制度扩围理解。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "菏泽市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "东部",
+      "省域实践",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "jingmen",
+    "province": "湖北省",
+    "name": "荆门市",
+    "jurisdiction": "湖北省",
+    "region": "中部",
+    "batch": "原有试点",
+    "mode": "服务给付",
+    "status": "verified",
+    "modeExplain": "通过定点机构购买/结算护理服务，强调服务目录、服务过程和质量监管。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "荆门市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "中部",
+      "服务给付",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "guangzhou",
+    "province": "广东省",
+    "name": "广州市",
+    "jurisdiction": "广东省",
+    "region": "东部",
+    "batch": "原有试点",
+    "mode": "服务给付",
+    "status": "verified",
+    "modeExplain": "通过定点机构购买/结算护理服务，强调服务目录、服务过程和质量监管。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "简明画像",
+    "benefit": "全国较少将轻度失能纳入保障的城市之一。",
+    "levels": "保障范围扩展至轻度失能人群。",
+    "catalog": "",
+    "institutions": "",
+    "highlights": [
+      "轻度失能纳入",
+      "保障范围扩展",
+      "服务给付样本"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study",
+      "user_city_policy_compilation"
+    ],
+    "sourceStatus": "已接入整理资料，正式提交前需补官方链接复核",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "chongqing",
+    "province": "重庆市",
+    "name": "重庆市",
+    "jurisdiction": "重庆市",
+    "region": "西部",
+    "batch": "原有试点",
+    "mode": "服务给付",
+    "status": "verified",
+    "modeExplain": "通过定点机构购买/结算护理服务，强调服务目录、服务过程和质量监管。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "重庆市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "西部",
+      "服务给付",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "chengdu",
+    "province": "四川省",
+    "name": "成都市",
+    "jurisdiction": "四川省",
+    "region": "西部",
+    "batch": "原有试点",
+    "mode": "混合给付",
+    "status": "verified",
+    "modeExplain": "服务给付与现金/补贴组合，兼顾家庭照护弹性与社会化服务供给。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "详细画像",
+    "benefit": "城镇职工月缴费约113元/人；参保人最高每月1796元基础护理待遇；10次专业上门护理；年度限额4800元辅助器具服务。",
+    "levels": "所有重度、中度失能情形纳入保障；评估标准覆盖成人、4—17岁、4岁以下三个年龄段。",
+    "catalog": "4类64个服务项目（产品）；远郊农村上门服务支付标准高于城市20%。",
+    "institutions": "近400家各类定点服务机构，直接从业人员近8000人。",
+    "highlights": [
+      "中重度纳入",
+      "64个项目",
+      "4800元辅具限额",
+      "近400家机构"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study",
+      "user_city_policy_compilation"
+    ],
+    "sourceStatus": "已接入整理资料，正式提交前需补官方链接复核",
+    "needsOfficialReview": true
+  },
+  {
+    "id": "shihezi",
+    "province": "新疆生产建设兵团",
+    "name": "石河子市",
+    "jurisdiction": "新疆生产建设兵团",
+    "region": "西部",
+    "batch": "原有试点",
+    "mode": "混合给付",
+    "status": "verified",
+    "modeExplain": "服务给付与现金/补贴组合，兼顾家庭照护弹性与社会化服务供给。",
+    "serviceObject": "失能人员",
+    "attribute": "社会保险；常被称为社保“第六险”",
+    "scenarios": [
+      "居家上门照护",
+      "养老服务机构照护",
+      "医疗机构护理",
+      "残疾人托养康复机构"
+    ],
+    "profileType": "基础画像",
+    "benefit": "石河子市已纳入长期护理保险试点体系。本页以试点批次、区域、给付路径和标准化服务场景构建基础政策画像。",
+    "levels": "重点围绕失能人员长期护理保障需求展开，具体评估等级以地方实施细则为准。",
+    "catalog": "可在地方医保局实施细则中继续接入服务项目目录、护理等级、封顶线与定点机构规则。",
+    "institutions": "",
+    "highlights": [
+      "原有试点",
+      "西部",
+      "混合给付",
+      "长期护理保障"
+    ],
+    "dataUpdatedAt": "2026-05-11",
+    "sourceIds": [
+      "national_trial_notice",
+      "payment_mode_study"
+    ],
+    "sourceStatus": "基础试点信息已整理，地方细则待补官方来源",
+    "needsOfficialReview": true
+  }
+]

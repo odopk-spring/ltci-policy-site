@@ -1,0 +1,42 @@
+[
+  {
+    "id": "national_trial_notice",
+    "title": "国家医保局、财政部关于扩大长期护理保险制度试点的指导意见",
+    "org": "国家医保局、财政部",
+    "docNo": "医保发〔2020〕37号",
+    "url": "",
+    "usage": "确认长期护理保险试点扩围、原有试点和新增试点城市结构。",
+    "status": "需补官方链接",
+    "checkedAt": "2026-05-11"
+  },
+  {
+    "id": "payment_mode_study",
+    "title": "28个试点城市待遇给付比较研究",
+    "org": "文献/研究资料",
+    "docNo": "",
+    "url": "",
+    "usage": "整理服务给付、混合给付、现金补贴三类给付模式。",
+    "status": "需补文献或资料链接",
+    "checkedAt": "2026-05-11"
+  },
+  {
+    "id": "user_city_policy_compilation",
+    "title": "用户补充的城市政策检索资料",
+    "org": "项目组整理",
+    "docNo": "",
+    "url": "",
+    "usage": "支撑详细画像和简明画像中的待遇、等级、目录、机构等字段。",
+    "status": "需逐城补医保局或政府官网链接",
+    "checkedAt": "2026-05-11"
+  },
+  {
+    "id": "thesis_results",
+    "title": "用户论文实证结果",
+    "org": "项目组论文",
+    "docNo": "",
+    "url": "",
+    "usage": "呈现 DID、Stacked DID、百度搜索指数机制和政策-需求-供给研究主线。",
+    "status": "需按论文终稿更新数值",
+    "checkedAt": "2026-05-11"
+  }
+]
